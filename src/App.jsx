@@ -4,7 +4,7 @@ import ServiceDetails from './ServiceDetails';
 import AboutUs from './AboutUs';
 import Industries from './Industries';
 import ContactUs from './ContactUs';
-import Team from './Team';
+
 import { SERVICES } from './servicesData';
 
 const TYPEWRITER_WORDS = ["Connecting Talent.", "Building Great Teams.", "Shaping Futures."];
@@ -123,7 +123,7 @@ function App() {
 
   const isAboutPage = pathname.includes('about.html');
   const isIndustriesPage = pathname.includes('industries.html');
-  const isTeamPage = pathname.includes('team.html');
+
   const isContactPage = pathname.includes('contact.html');
 
   return (
@@ -148,7 +148,7 @@ function App() {
               </ul>
             </li>
             <li><a href="/industries.html">Industries</a></li>
-            <li><a href="/team.html">Team</a></li>
+
             <li><a href="/contact.html">Contact</a></li>
           </ul>
           <div className="nav-actions">
@@ -167,8 +167,7 @@ function App() {
         <AboutUs />
       ) : isIndustriesPage ? (
         <Industries />
-      ) : isTeamPage ? (
-        <Team />
+
       ) : isContactPage ? (
         <ContactUs />
       ) : (
@@ -250,50 +249,7 @@ function App() {
         </div>
       </section>
 
-      {/* Team Section */}
-      <section className="section team bg-light" id="team">
-        <div className="container">
-          <div className="section-header text-center fade-up">
-            <div className="section-tag">Our Experts</div>
-            <h2 className="section-title">Meet the <span>Team</span></h2>
-          </div>
-          <div className="team-grid mt-40">
-            <div className="team-card fade-up">
-              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600" alt="Sarah" />
-              <div className="team-info">
-                <h3>Sarah Johnson</h3>
-                <p>CEO</p>
-                <div className="team-socials">
-                  <a href="#" aria-label="LinkedIn"><i className="fa-brands fa-linkedin"></i></a>
-                  <a href="#" aria-label="Gmail"><i className="fa-solid fa-envelope"></i></a>
-                </div>
-              </div>
-            </div>
-            <div className="team-card fade-up delay-100">
-              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600" alt="Michael" />
-              <div className="team-info">
-                <h3>Michael Chen</h3>
-                <p>VP, Hiring</p>
-                <div className="team-socials">
-                  <a href="#" aria-label="LinkedIn"><i className="fa-brands fa-linkedin"></i></a>
-                  <a href="#" aria-label="Gmail"><i className="fa-solid fa-envelope"></i></a>
-                </div>
-              </div>
-            </div>
-            <div className="team-card fade-up delay-200">
-              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600" alt="Emily" />
-              <div className="team-info">
-                <h3>Emily Davis</h3>
-                <p>Head of Staffing</p>
-                <div className="team-socials">
-                  <a href="#" aria-label="LinkedIn"><i className="fa-brands fa-linkedin"></i></a>
-                  <a href="#" aria-label="Gmail"><i className="fa-solid fa-envelope"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+
 
       {/* Testimonials Section */}
       <section className="section testimonials" id="testimonials">
@@ -388,7 +344,7 @@ function App() {
               <li><a href="/about.html">About Us</a></li>
               <li><a href="/#services">Services</a></li>
               <li><a href="/industries.html">Industries</a></li>
-              <li><a href="/team.html">Team</a></li>
+
             </ul>
           </div>
           

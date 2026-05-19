@@ -15,7 +15,6 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         about: resolve(__dirname, 'about.html'),
         industries: resolve(__dirname, 'industries.html'),
-        team: resolve(__dirname, 'team.html'),
         contact: resolve(__dirname, 'contact.html'),
         service: resolve(__dirname, 'service.html')
       }
