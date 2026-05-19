@@ -302,9 +302,9 @@ function App() {
           <div className="contact-info fade-in-left">
             <h2 className="section-title">Contact <span>Us</span></h2>
             <div className="info-items mt-30">
-              <p><i className="fa-solid fa-envelope"></i> contact@kareeraxis.com</p>
-              <p><i className="fa-solid fa-phone"></i> +1 (800) 123-4567</p>
-              <p><i className="fa-solid fa-location-dot"></i> 1250 Broadway, NY 10001</p>
+              <p><i className="fa-solid fa-envelope"></i> kareeraxis@gmail.com</p>
+              <p><i className="fa-solid fa-phone"></i> +91 9016794855</p>
+              <p><i className="fa-solid fa-location-dot"></i> 314, Sharan Circle Business Hub, Zundal, Ahmedabad, Gujarat 382424</p>
             </div>
           </div>
           <div className="contact-form-wrapper fade-in-right">
@@ -359,9 +359,9 @@ function App() {
           
           <div className="footer-contact">
             <h4>Contact Info</h4>
-            <p><i className="fa-solid fa-location-dot"></i> 1250 Broadway, Suite 3600<br/>New York, NY 10001</p>
-            <p><i className="fa-solid fa-envelope"></i> contact@kareeraxis.com</p>
-            <p><i className="fa-solid fa-phone"></i> +1 (800) 123-4567</p>
+            <p><i className="fa-solid fa-location-dot"></i> 314, Sharan Circle Business Hub,<br/>Zundal, Ahmedabad, Gujarat 382424</p>
+            <p><i className="fa-solid fa-envelope"></i> kareeraxis@gmail.com</p>
+            <p><i className="fa-solid fa-phone"></i> +91 9016794855</p>
           </div>
         </div>
         <div className="footer-bottom container">

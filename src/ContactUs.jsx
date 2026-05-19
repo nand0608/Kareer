@@ -24,8 +24,8 @@ export default function ContactUs() {
             
             <div style={{ marginBottom: '40px' }}>
               <h4 style={{ color: 'var(--primary-color)', marginBottom: '10px', fontSize: '1.2rem' }}><i className="fa-solid fa-map-pin"></i> North America Head Quarters</h4>
-              <p style={{ color: '#666', lineHeight: '1.6' }}>1250 Broadway, Suite 3600<br/>New York, NY 10001, USA</p>
-              <p style={{ marginTop: '10px', fontWeight: 'bold' }}>+1 (800) 123-4567</p>
+              <p style={{ color: '#666', lineHeight: '1.6' }}>314, Sharan Circle Business Hub,<br/>Zundal, Ahmedabad, Gujarat 382424</p>
+              <p style={{ marginTop: '10px', fontWeight: 'bold' }}>+91 9016794855</p>
               <p style={{ marginTop: '5px', color: 'var(--primary-color)' }}>na-operations@kareeraxis.com</p>
             </div>
 

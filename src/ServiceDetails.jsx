@@ -59,7 +59,7 @@ export default function ServiceDetails({ service }) {
             <div className="sidebar-widget" style={{ backgroundColor: 'var(--primary-color)', color: 'white', padding: '30px', borderRadius: '12px', position: 'relative', overflow: 'hidden' }}>
               <div style={{ position: 'absolute', right: '-20px', bottom: '-20px', opacity: '0.1', fontSize: '8rem' }}><i className="fa-solid fa-phone"></i></div>
               <h3 style={{ marginBottom: '15px', position: 'relative', zIndex: 1 }}>Call Us 24/7</h3>
-              <p style={{ fontSize: '1.3rem', fontWeight: 'bold', position: 'relative', zIndex: 1 }}>+1 (800) 123-4567</p>
+              <p style={{ fontSize: '1.3rem', fontWeight: 'bold', position: 'relative', zIndex: 1 }}>+91 9016794855</p>
               <p style={{ marginTop: '10px', fontSize: '0.9rem', opacity: '0.8', position: 'relative', zIndex: 1 }}>support@kareeraxis.com</p>
             </div>
           </div>
